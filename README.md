@@ -18,8 +18,4 @@ The goal of this project is to understand the basics of Express.js through simpl
 - HTML
 - JavaScript
 - Node.js
-- Express.js
-
-## About
-
-A simple practice repository documenting my early learning and experiments with Express.js as I build my understanding of backend development.
+- Express.j
